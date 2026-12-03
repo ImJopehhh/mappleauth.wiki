@@ -26,4 +26,3 @@
 ### 🛠️ Technical & Architecture
 * [[System Flows & Handshake|System-Flows]]
 * [[Database Schema|Database-Schema]]
-* [[UI Design Standards|UI-Design-Standards]]
