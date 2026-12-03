@@ -1,10 +1,10 @@
-# Configuration Guide
+# ⚙️ Configuration Guide
 
 All core settings for **MappleAuth** are managed in `/plugins/MappleAuth/config.yml`. After making changes, apply them seamlessly without restarting the server using `/mauthadmin reload`.
 
 ---
 
-## » Hybrid Auth & Official Name Policy
+## 🔐 Hybrid Auth & Official Name Policy
 
 Control how MappleAuth handles Crack (Offline) players attempting to join with an unclaimed Official Mojang username:
 
@@ -18,7 +18,7 @@ Control how MappleAuth handles Crack (Offline) players attempting to join with a
 
 ---
 
-## » Synchronization Java-Bedrock (SJB)
+## 🔄 Synchronization Java-Bedrock (SJB)
 
 Configure cross-platform linking behavior under `settings.bedrock`:
 
@@ -31,7 +31,7 @@ Configure cross-platform linking behavior under `settings.bedrock`:
 
 ---
 
-## » Virtual Limbo & Security
+## 🛡️ Virtual Limbo & Security
 
 Unauthenticated players are held in a **Virtual Limbo** (damage immune, movement/interaction/chat blocked, exact logout position preserved) until they authenticate.
 
@@ -39,7 +39,7 @@ Unauthenticated players are held in a **Virtual Limbo** (damage immune, movement
 
 ---
 
-## » Alt Detection & Exemptions
+## 🕵️ Alt Detection & Exemptions
 
 Configure lightweight multi-account tracking and enforcement:
 
@@ -56,7 +56,7 @@ Configure lightweight multi-account tracking and enforcement:
 
 ---
 
-## » UI, Titles & Dialogs (`messages`)
+## 🎨 UI, Titles & Dialogs (`messages`)
 
 MappleAuth uses **MiniMessage** for all chat, title, and dialog formatting.
 
@@ -73,7 +73,7 @@ Adjust the layout dimensions of the ToS Dialog (`Paper 1.21.6+`):
 
 ---
 
-## » Applying Changes (Zero-Downtime Reload)
+## 🔄 Applying Changes (Zero-Downtime Reload)
 
 Run the following command in-game or from the console after editing `config.yml`:
 
@@ -85,7 +85,7 @@ This reloads `config.yml`, clears `reportCache`, and safely refreshes both the *
 
 ---
 
-## » Next Steps
+## ➡️ Next Steps
 
-* Set up SQLite or MySQL → [[Database Setup|Database-Setup]]
-* Learn more about account policies → [[Hybrid Account Architecture|Hybrid-Account-Architecture]]
+* Set up SQLite or MySQL in [[Database Setup|Database-Setup]].
+* Learn more about account policies in [[Hybrid Account Architecture|Hybrid-Account-Architecture]].
